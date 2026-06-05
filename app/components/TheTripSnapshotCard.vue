@@ -9,6 +9,7 @@ import {
 
 import NumberFlow from '@number-flow/vue'
 import type { Component } from 'vue'
+import {formatLocalDateTime} from "../lib/dateUtil";
 
 interface Props {
   title: string
@@ -43,7 +44,7 @@ withDefaults(defineProps<Props>(), {
             &nbsp;
            <h1>{{ title }}</h1>
          </div>
-          <p class="font-medium">{{timestamp}}</p>
+          <p class="font-medium">{{formatLocalDateTime(timestamp)}}</p>
         </div>
       </CardTitle>
 
